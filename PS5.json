@@ -1,0 +1,14 @@
+{
+  "DATA": {
+    "https://www.web.site/ps5 dump.pkg": {
+      "title_id": "PPSA79229",
+      "region": "EUR",
+      "name": "PS5 Dump",
+      "version": "8.04",
+      "release": "07-14-2028",
+      "size": 49758263762,
+      "min_fw": "6.06",
+      "cover_url": null
+    }
+  }
+}

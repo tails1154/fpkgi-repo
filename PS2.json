@@ -1,0 +1,14 @@
+{
+  "DATA": {
+    "https://www.web.site/ps2-classic.pkg": {
+      "title_id": "CUSA04683",
+      "region": "JAP",
+      "name": "PlayStation 2 Classic",
+      "version": "1.09",
+      "release": "03-17-2050",
+      "size": 41876197359,
+      "min_fw": "10.30",
+      "cover_url": null
+    }
+  }
+}

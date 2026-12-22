@@ -1,0 +1,14 @@
+{
+  "DATA": {
+    "https://www.web.site/update.pkg": {
+      "title_id": "CUSA83013",
+      "region": "JAP",
+      "name": "Update",
+      "version": "3.41",
+      "release": "03-19-2028",
+      "size": 49863202233,
+      "min_fw": "8.99",
+      "cover_url": null
+    }
+  }
+}

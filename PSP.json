@@ -1,0 +1,14 @@
+{
+  "DATA": {
+    "https://www.web.site/psp-remaster.pkg": {
+      "title_id": "CUSA49170",
+      "region": "EUR",
+      "name": "PSP Remaster",
+      "version": "9.53",
+      "release": "03-07-2007",
+      "size": 8035391694,
+      "min_fw": "12.87",
+      "cover_url": null
+    }
+  }
+}

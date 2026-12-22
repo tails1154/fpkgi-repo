@@ -1,0 +1,14 @@
+{
+  "DATA": {
+    "https://www.web.site/dlc.pkg": {
+      "title_id": "CUSA12171",
+      "region": "ASIA",
+      "name": "DLC",
+      "version": "1.92",
+      "release": "07-27-2049",
+      "size": 42086074301,
+      "min_fw": "2.18",
+      "cover_url": null
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "DATA": {
+    "https://www.web.site/application.pkg": {
+      "title_id": "CUSA53965",
+      "region": "JAP",
+      "name": "Application",
+      "version": "4.09",
+      "release": "11-10-2006",
+      "size": 8140330165,
+      "min_fw": "1.81",
+      "cover_url": null
+    }
+  }
+}

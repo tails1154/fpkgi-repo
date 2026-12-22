@@ -1,0 +1,14 @@
+{
+  "DATA": {
+    "https://www.web.site/game.pkg": {
+      "title_id": "CUSA61092",
+      "region": null,
+      "name": "Game",
+      "version": "1.07",
+      "release": "09-11-2017",
+      "size": 28949296963,
+      "min_fw": "10.93",
+      "cover_url": null
+    }
+  }
+}

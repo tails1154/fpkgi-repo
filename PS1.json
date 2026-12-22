@@ -1,0 +1,14 @@
+{
+  "DATA": {
+    "https://www.web.site/ps1-classic.pkg": {
+      "title_id": "CUSA47658",
+      "region": "EUR",
+      "name": "PlayStation Classic",
+      "version": "3.62",
+      "release": "02-18-2030",
+      "size": 49233571407,
+      "min_fw": "8.36",
+      "cover_url": null
+    }
+  }
+}

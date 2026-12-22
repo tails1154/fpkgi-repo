@@ -1,0 +1,14 @@
+{
+  "DATA": {
+    "https://www.web.site/theme.pkg": {
+      "title_id": "CUSA21442",
+      "region": null,
+      "name": "Theme",
+      "version": "6.79",
+      "release": "07-02-2050",
+      "size": 10553914999,
+      "min_fw": "12.39",
+      "cover_url": null
+    }
+  }
+}

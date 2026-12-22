@@ -1,0 +1,14 @@
+{
+  "DATA": {
+    "https://www.web.site/demo.pkg": {
+      "title_id": "CUSA52220",
+      "region": "EUR",
+      "name": "Demo",
+      "version": "0.43",
+      "release": "12-05-2019",
+      "size": 34308946370,
+      "min_fw": "9.37",
+      "cover_url": null
+    }
+  }
+}

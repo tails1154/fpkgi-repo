@@ -1,0 +1,14 @@
+{
+  "DATA": {
+    "https://www.web.site/emulator.pkg": {
+      "title_id": "CUSA40457",
+      "region": "ASIA",
+      "name": "Emulator",
+      "version": "1.71",
+      "release": "07-26-2034",
+      "size": 28735526330,
+      "min_fw": "9.26",
+      "cover_url": null
+    }
+  }
+}
